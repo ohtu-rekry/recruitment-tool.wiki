@@ -1,6 +1,6 @@
 This page will tell you what you need in order to succesfully install and run the recruitment-tool.
 
-1. Install [docker](https://docs.docker.com/install/)
+1. Install [docker](https://docs.docker.com/install/) *NB! Docker version needs to be at least 18.03 to support multistage builds*
 
 2. Then install [docker-compose](https://docs.docker.com/compose/install/).
 
