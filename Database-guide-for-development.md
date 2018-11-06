@@ -6,39 +6,44 @@ Ubuntu: https://www.postgresql.org/download/linux/ubuntu/
 
 2. If port isn’t 5432 by default, set that as the port 
 
-### FOR LINUX, MAC INSTRUCTIONS LOWER
+### Linux
 
-3. After downloading postgres create an user with sudo -u postgres createuser rekrysofta
+3. After downloading postgres create an user with `sudo -u postgres createuser rekrysofta`
+3.1 You  need to set password for created user by logging into psql using `sudo -u postgres psql`
+3.2 Then set the password for rekrysofta to rekrysofta by using `\password rekrysofta`
 
-3.1 You  need to set password for created user by logging into psql using sudo -u postgres psql
-3.2 Then set the password for rekrysofta to rekrysofta by using \password rekrysofta
+4. Create the database by using `sudo -u postgres createdb ohturekry`
 
-4. Create the database by using sudo -u postgres createdb ohturekry
-
-5. Log back into postgres and connect to the db using \connect ohturekry
+5. Log back into postgres and connect to the db using `\connect ohturekry`
 
 6. In the server folder create .env file and set these:
+```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
 DB_NAME=ohturekry
 DB_HOST=localhost
 DB_PORT=5432
+```
 
 7. In the root folder (same as where Dockerfile is) create .env file and set these
+```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
 DB_NAME=ohturekry
 DB_HOST=database
 DB_PORT=5432
+```
 
-### WITH MAC DO THIS
+### Mac
 
 3. After installing the Postgres app just simply create database called ohturekry and double-check that the port it is using is 5432, go to the server folder and create .env file and set these
+```
 DB_USERNAME= <name-of-your-computer>
 DB_PASSWORD= 
 DB_NAME=ohturekry
 DB_HOST=localhost
 DB_PORT=5432
+```
 
 4.Go to the project’s root folder and create .env and set these 
 DB_USERNAME=rekrysofta
