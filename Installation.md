@@ -1,7 +1,15 @@
 This page will tell you what you need in order to succesfully install and run the recruitment-tool.
 
-First [clone](https://git-scm.com/docs/git-clone) the github repository locally, then change your active directory to the directory of the cloned repository.
+1. Install [docker](https://docs.docker.com/install/)
 
-You need to then install [docker-compose](https://docs.docker.com/compose/install/).
+2. Then install [docker-compose](https://docs.docker.com/compose/install/).
 
-After docker-compose is installed, you need to first build the application by running `docker-compose build` and after it's been built succesfully use `docker-compose up` to run the application.
+3. [Clone](https://git-scm.com/docs/git-clone) the github repository locally, then change your active directory to the directory of the cloned repository.
+
+4. Follow the [guide](https://github.com/ohtu-rekry/recruitment-tool/wiki/Database-guide-for-development) to configure development database
+
+5. In the project root run `chmod +x ./scripts/init.sh`
+
+6. Finally, to build the project to run on localhost run `./scripts/init.sh` in the project root
+
+The application is now up and running in localhost. 
