@@ -9,14 +9,11 @@ Ubuntu: https://www.postgresql.org/download/linux/ubuntu/
 ### Linux
 
 3. After downloading postgres create an user with `sudo -u postgres createuser rekrysofta`
-3.1 You  need to set password for created user by logging into psql using `sudo -u postgres psql`
-3.2 Then set the password for rekrysofta to rekrysofta by using `\password rekrysofta`
-
-4. Create the database by using `sudo -u postgres createdb ohturekry`
-
-5. Log back into postgres and connect to the db using `\connect ohturekry`
-
-6. In the server folder create .env file and set these:
+4. You  need to set password for created user by logging into psql using `sudo -u postgres psql`
+5. Then set the password for rekrysofta to rekrysofta by using `\password rekrysofta`
+6. Create the database by using `sudo -u postgres createdb ohturekry`
+7. Log back into postgres and connect to the db using `\connect ohturekry`
+8. In the server folder create .env file and set these:
 ```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
@@ -24,8 +21,7 @@ DB_NAME=ohturekry
 DB_HOST=localhost
 DB_PORT=5432
 ```
-
-7. In the root folder (same as where Dockerfile is) create .env file and set these
+9. In the root folder (same as where Dockerfile is) create .env file and set these
 ```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
@@ -46,12 +42,13 @@ DB_PORT=5432
 ```
 
 4.Go to the project’s root folder and create .env and set these 
+```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
 DB_NAME=ohturekry
 DB_HOST=database
 DB_PORT=5432
-
+```
 
 
 ## Running migrations
