@@ -6,10 +6,12 @@ This page will tell you what you need in order to succesfully install and run th
 
 3. [Clone](https://git-scm.com/docs/git-clone) the github repository locally, then change your active directory to the directory of the cloned repository.
 
-4. Follow the [guide](https://github.com/ohtu-rekry/recruitment-tool/wiki/Database-guide-for-development) to configure development database
+4. Follow the [DB guide](https://github.com/ohtu-rekry/recruitment-tool/wiki/Database-guide-for-development) to configure development database
 
-5. In the project root run `chmod +x ./scripts/init.sh`
+5. Then make changes according to the [ethereal guide](https://github.com/ohtu-rekry/recruitment-tool/wiki/ethereal-email)
 
-6. Finally, to build the project to run on localhost run `./scripts/init.sh` in the project root
+6. In the project root run `chmod +x ./scripts/init.sh`
+
+7. Finally, to build the project to run on localhost run `./scripts/init.sh` in the project root
 
 The application is now up and running in localhost. 
