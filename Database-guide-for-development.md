@@ -52,7 +52,7 @@ DB_PORT=5432
 
 ## Inspect database locally
 
-To see what's in the database in your local environment, you need to start an interactive session in the `postgres:10` container. See [here](https://github.com/ohtu-rekry/recruitment-tool/wiki/tips-for-testing) for instructions how to do that.
+To see what's in the database in your local environment, you need to start an interactive session in the `postgres:10` container. See [here](https://github.com/ohtu-rekry/recruitment-tool/wiki/Tips-for-running-tests) for instructions how to do that.
 
 Then type in 
 ```
