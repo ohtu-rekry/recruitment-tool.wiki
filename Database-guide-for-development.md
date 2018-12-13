@@ -13,7 +13,7 @@ Ubuntu: https://www.postgresql.org/download/linux/ubuntu/
 5. Then set the password for rekrysofta to rekrysofta by using `\password rekrysofta`
 6. Create the database by using `sudo -u postgres createdb ohturekry`
 7. Log back into postgres and connect to the db using `\connect ohturekry`
-8. In the server folder create .env file and set these:
+8. In the server **AND** the emailer folders create .env file and set these:
 ```
 DB_USERNAME=rekrysofta
 DB_PASSWORD=rekrysofta
@@ -32,7 +32,7 @@ DB_PORT=5432
 
 ### Mac
 
-3. After installing the Postgres app just simply create database called ohturekry and double-check that the port it is using is 5432, go to the server folder and create .env file and set these
+3. After installing the Postgres app just simply create database called ohturekry and double-check that the port it is using is 5432, go to the server folder and create .env file and set these. Also create the .env file with same values in the emailer folder
 ```
 DB_USERNAME= <name-of-your-computer>
 DB_PASSWORD= 
