@@ -1,4 +1,5 @@
 [Create an ethereal account](https://ethereal.email/)
+
 Put the email address into the server and emailer .env-file
 
 `ETHEREAL_USERNAME={email address}`
