@@ -50,6 +50,20 @@ DB_HOST=database
 DB_PORT=5432
 ```
 
+## Inspect database locally
+
+To see what's in the database in your local environment, you need to start an interactive session in the `postgres:10` container. See [here](https://github.com/ohtu-rekry/recruitment-tool/wiki/tips-for-testing) for instructions how to do that.
+
+Then type in 
+```
+psql -U rekrysofta -d ohturekry
+```
+to connect to the database
+
+Remember that to execute postgreSQL statements, all table names must be surrounded by double quotes:
+```
+SELECT * FROM "JobApplications";
+```
 
 ## Running migrations
 
