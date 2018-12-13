@@ -1,0 +1,2 @@
+![Database schema](https://lh4.googleusercontent.com/p2owZAkaEUP8vxcR4zDQMl6MrsPVNcYCgavVX186Ag7cBD3Au2F85qcZYRoQbR7vK1HkCpqUA4-2YjY_mgiz=w2560-h1337)
+The database schema for the rekrysofta-application.
