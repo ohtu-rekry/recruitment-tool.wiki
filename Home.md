@@ -6,6 +6,8 @@ For information about how to set up database, and how to make changes in it usin
 
 [Here](https://github.com/ohtu-rekry/recruitment-tool/wiki/Docker-guide) are some tips for using Docker
 
+[Here](https://drive.google.com/open?id=1QWJg151oySu2p9H6j8WcWrMDNbsXlbS7) is a diagram for the database schema
+
 ### Definition of Done
 
 A story or a task is done when
